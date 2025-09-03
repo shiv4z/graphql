@@ -1,0 +1,29 @@
+
+
+
+type Mutation {
+   createProduct(product : ProductInput): Product!
+}
+
+
+input ProductInput {
+    name: String
+    price: Float
+    manufacturer: String
+    quantity: Int
+  }
+
+
+type Query {
+    getAllProducts: [Product!]!
+    getProduct(productId : Int!): Product!
+}
+
+type Product {
+    id: ID!
+    name: String
+    price: Float
+    manufacturer: String
+    quantity: Int
+
+}
